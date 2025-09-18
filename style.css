@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 0;
+}
+
+.profile {
+  background: white;
+  width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.profile h1 {
+  color: #1877f2; /* синій колір як у Facebook */
+}
+
+.photo {
+  width: 200px;
+  height: 200px;
+  margin: 15px auto;
+  border-radius: 10px;
+  background: #ddd;
+  font-size: 150px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+}
+
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 20px auto;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+table th, table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+table th {
+  background-color: #1877f2;
+  color: white;
+}
